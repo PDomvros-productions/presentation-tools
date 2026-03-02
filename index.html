@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soft Skills Lab 2026 | Ultimate Presentation Cheat Codes</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+        :root {
+            /* Soft, pale teal vibes */
+            --bg-color: #ebfafa; 
+            --text-dark: #1e3333;
+            --card-bg: #dcf5f3; 
+            --nested-bg: #eafafa;
+            
+            /* Vibrant Accents */
+            --accent-pink: #ff3366;
+            --accent-blue: #00b0ff;
+            --accent-orange: #ff9f43;
+            --accent-green: #00d2d3;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 150, 150, 0.08);
+            border-top: 8px solid var(--accent-blue);
+        }
+
+        .super-title {
+            text-align: center;
+            color: var(--accent-orange);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9em;
+            font-weight: 800;
+            margin-bottom: -5px;
+        }
+
+        h1 {
+            color: var(--text-dark);
+            text-align: center;
+            font-weight: 800;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 1.1em;
+            color: #4b6b6b;
+            margin-bottom: 40px;
+        }
+
+        /* Toggle Button */
+        .toggle-container {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .button {
+            background-color: var(--accent-pink);
+            color: #ffffff;
+            border: none;
+            padding: 12px 28px;
+            font-size: 1.1em;
+            font-weight: 600;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 51, 102, 0.3);
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 51, 102, 0.5);
+        }
+
+        /* Collapsibles */
+        details {
+            margin-bottom: 15px;
+            background: var(--nested-bg);
+            border-radius: 12px;
+            border: 2px solid #c2ece8;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        details[open] {
+            border-color: var(--accent-blue);
+            box-shadow: 0 5px 15px rgba(0, 194, 255, 0.15);
+        }
+
+        summary {
+            padding: 20px;
+            font-size: 1.3em;
+            font-weight: 800;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: var(--text-dark);
+            background: var(--nested-bg);
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary:after {
+            content: "+";
+            font-size: 1.5em;
+            color: var(--accent-pink);
+            transition: transform 0.3s;
+        }
+
+        details[open] > summary:after {
+            content: "−";
+            transform: rotate(180deg);
+        }
+
+        .content {
+            padding: 0 20px 20px 20px;
+        }
+
+        /* Nested Collapsibles */
+        .nested-details {
+            margin-top: 10px;
+            border: 2px solid #c2ece8;
+            border-left: 5px solid var(--accent-orange);
+            background: var(--bg-color);
+        }
+
+        .nested-details[open] {
+            border-color: #c2ece8;
+            border-left: 5px solid var(--accent-orange);
+            box-shadow: none;
+        }
+
+        .nested-details summary {
+            font-size: 1.1em;
+            font-weight: 600;
+            padding: 15px;
+            background: var(--bg-color);
+        }
+
+        .nested-details summary:after {
+            color: var(--accent-orange);
+            font-size: 1.2em;
+        }
+
+        .nested-content {
+            padding: 15px;
+            font-size: 0.95em;
+            color: #2d3436;
+        }
+
+        /* Links */
+        a.tool-link {
+            display: inline-block;
+            margin-top: 10px;
+            margin-right: 10px;
+            padding: 8px 16px;
+            background-color: var(--accent-blue);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9em;
+            transition: background 0.3s;
+        }
+
+        a.tool-link:hover {
+            background-color: #008ecc;
+        }
+
+        a.yt-link {
+            background-color: var(--accent-pink);
+        }
+
+        a.yt-link:hover {
+            background-color: #e60039;
+        }
+
+        /* Data Button Styles */
+        .data-button-container {
+            text-align: center;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        .data-button {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #1e3333;
+            text-decoration: none;
+            padding: 15px 35px;
+            font-size: 1.2em;
+            font-weight: 800;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 210, 211, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .data-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 210, 211, 0.6);
+            background-color: #00e6e6;
+        }
+
+        /* Section Specific Colors */
+        #cat-design { border-left-color: var(--accent-pink); }
+        #cat-ai { border-left-color: var(--accent-green); }
+
+        /* Footer */
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px dashed #b2e0dc;
+            text-align: center;
+            font-size: 0.9em;
+            color: #4b6b6b;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="toggle-container">
+        <button class="button" id="langToggle" onclick="toggleLanguage()">🇬🇷 Switch to Greek</button>
+    </div>
+
+    <div id="english">
+        <div class="super-title">Soft Skills Lab 2026</div>
+        <h1>Ultimate Presentation Cheat Codes 🚀</h1>
+        <p class="intro">Drop the stress and get the top grade. Everything here auto-saves, making it effortless to save the work for us to return at a later stage. Click a category to explore!</p>
+        
+        <details>
+            <summary>🏛️ The Classic Legends (Zero Cost)</summary>
+            <div class="content">
+                <p>Totally free, zero weird limits, and perfect for team projects.</p>
+                
+                <details class="nested-details">
+                    <summary>Google Slides</summary>
+                    <div class="nested-content">
+                        The MVP for group projects. Everyone can type at the same time, and it auto-saves straight to Google Drive.
+                        <br>
+                        <a href="https://docs.google.com/presentation" target="_blank" class="tool-link">🌐 Open Google Slides</a>
+                        <a href="https://www.youtube.com/results?search_query=google+slides+tutorial+for+students" target="_blank" class="tool-link yt-link">▶️ Watch Tutorial</a>
+                    </div>
+                </details>
+
+                <details class="nested-details">
+                    <summary>Microsoft PowerPoint (Web)</summary>
+                    <div class="nested-content">
+                        The web version is entirely free! Packed with sick transitions and saves securely to OneDrive.
+                        <br>
+                        <a href="https://www.office.com/launch/powerpoint" target="_blank" class="tool-link">🌐 Open PowerPoint</a>
+                        <a href="https://www.youtube.com/results?search_query=powerpoint+web+tutorial" target="_blank" class="tool-link yt-link">▶️ Watch Tutorial</a>
+                    </div>
+                </details>
+
+                <details class="nested-details">
+                    <summary>Zoho Show</summary>
+                    <div class="nested-content">
+                        Super clean, distraction-free, and totally free. A massive hidden gem if you want something different.
+                        <br>
+                        <a href="https://www.zoho.com/show/" target="_blank" class="tool-link">🌐 Open Zoho Show</a>
+                        <a href="https://www.youtube.com/results?search_query=zoho+show+presentation+tutorial" target="_blank" class="tool-link yt-link">▶️ Watch Tutorial</a>
+                    </div>
+                </details>
+            </div>
+        </details>
+
+        <details>
+            <summary>🎨 The Design Playgrounds</summary>
+            <div class="content">
+                <p>Want your project to look like a professional influencer designed it?</p>
+                
+                <details class="nested-details" id="cat-design">
+                    <summary>Canva</summary>
+                    <div class="nested-content">
+                        The ultimate sandbox. You get millions of free stickers, cool fonts, and graphics to drag and drop.
+                        <br>
+                        <a href="https://www.canva.com/presentations/" target="_blank" class="tool-link">🌐 Open Canva</a>
+                        <a href="https://www.youtube.com/results?search_query=canva+presentation+tutorial" target="_blank" class="tool-link yt-link">▶️ Watch Tutorial</a>
+                    </div>
+                </details>
+
+                <details class="nested-details" id="cat-design">
+                    <summary>Pitch</summary>
+                    <div class="nested-content">
+                        A super-organized digital hub for your crew. Perfect if you want to build something ultra-premium.
+                        <br>
+                        <a href="https://pitch.com/" target="_blank" class="tool-link">🌐 Open Pitch</a>
+                        <a href="https://www.youtube.com/results?search_query=pitch.com+tutorial" target="_blank" class="tool-link yt-link">▶️ Watch Tutorial</a>
+                    </div>
+                </details>
+            </div>
+        </details>
+
+        <details>
+            <summary>🤖 The AI Cheat Codes</summary>
+            <div class="content">
+                <p>Let the bots do the heavy lifting and draft the slides for you.</p>
+
+                <details class="nested-details" id="cat-ai">
+                    <summary>Gamma</summary>
+                    <div class="nested-content">
+                        Basically magic. You type a prompt, and it builds a sleek, modern mini-website deck.
+                        <br>
+                        <a href="https://gamma.app/" target="_blank" class="tool-link">🌐 Open Gamma</a>
+                        <a href="https://www.youtube.com/results?search_query=gamma+ai+presentation+tutorial" target="_blank" class="tool-link yt-link">▶️ Watch Tutorial</a>
+                    </div>
+                </details>
+
+                <details class="nested-details" id="cat-ai">
+                    <summary>Manus AI</summary>
+                    <div class="nested-content">
+                        It actually *researches* the topic for you before making slides. Plus, free tokens refresh daily!
+                        <br>
+                        <a href="https://manus.ai/" target="_blank" class="tool-link">🌐 Open Manus AI</a>
+                    </div>
+                </details>
+
+                <details class="nested-details" id="cat-ai">
+                    <summary>QuillBot AI</summary>
+                    <div class="nested-content">
+                        Super fast and frictionless. Just drop your notes in, and it handles the drafting instantly.
+                        <br>
+                        <a href="https://quillbot.com/" target="_blank" class="tool-link">🌐 Open QuillBot</a>
+                    </div>
+                </details>
+            </div>
+        </details>
+
+        <div class="data-button-container">
+            <a href="https://docs.google.com/spreadsheets/d/1KgvyvTPIZdSGg7JpwOQAWS_oT8QRj3_MJK1pgHL9ODg/edit?usp=sharing" target="_blank" class="data-button">📊 Your Data</a>
+        </div>
+
+        <div class="footer">
+            Created by Panagiotis Domvros, English and Drama Teacher, 1st Middle School of Pylea Principal
+        </div>
+    </div>
+
+    <div id="greek" style="display: none;">
+        <div class="super-title">Εργαστήριο Δεξιοτήτων 2026</div>
+        <h1>Τα Απόλυτα Cheat Codes Παρουσιάσεων 🚀</h1>
+        <p class="intro">Τέλος το άγχος, πάμε για το 20άρι! Όλα εδώ κάνουν auto-save, οπότε μπορούμε πανεύκολα να αποθηκεύσουμε τη δουλειά για να επιστρέψουμε σε αυτή σε μεταγενέστερο στάδιο. Κάνε κλικ σε μια κατηγορία!</p>
+        
+        <details>
+            <summary>🏛️ Οι Κλασικοί Θρύλοι (Τσάμπα)</summary>
+            <div class="content">
+                <p>Εντελώς δωρεάν, χωρίς όρια, τέλεια για ομαδικές εργασίες.</p>
+                
+                <details class="nested-details">
+                    <summary>Google Slides</summary>
+                    <div class="nested-content">
+                        Ο MVP για ομάδες. Γράφετε όλοι μαζί και σώζονται αυτόματα στο Drive.
+                        <br>
+                        <a href="https://docs.google.com/presentation" target="_blank" class="tool-link">🌐 Άνοιγμα Google Slides</a>
+                        <a href="https://www.youtube.com/results?search_query=google+slides+tutorial+greek" target="_blank" class="tool-link yt-link">▶️ Δες Tutorial</a>
+                    </div>
+                </details>
+
+                <details class="nested-details">
+                    <summary>Microsoft PowerPoint (Web)</summary>
+                    <div class="nested-content">
+                        Η online έκδοση είναι δωρεάν! Φοβερά animations και αποθήκευση στο OneDrive.
+                        <br>
+                        <a href="https://www.office.com/launch/powerpoint" target="_blank" class="tool-link">🌐 Άνοιγμα PowerPoint</a>
+                        <a href="https://www.youtube.com/results?search_query=powerpoint+tutorial+greek" target="_blank" class="tool-link yt-link">▶️ Δες Tutorial</a>
+                    </div>
+                </details>
+
+                <details class="nested-details">
+                    <summary>Zoho Show</summary>
+                    <div class="nested-content">
+                        Σούπερ καθαρό και δωρεάν. Κρυφό διαμαντάκι αν βαρέθηκες το Google.
+                        <br>
+                        <a href="https://www.zoho.com/show/" target="_blank" class="tool-link">🌐 Άνοιγμα Zoho Show</a>
+                    </div>
+                </details>
+            </div>
+        </details>
+
+        <details>
+            <summary>🎨 Οι Παιδικές Χαρές του Design</summary>
+            <div class="content">
+                <p>Θες η εργασία σου να μοιάζει λες και τη σχεδίασε επαγγελματίας;</p>
+                
+                <details class="nested-details" id="cat-design">
+                    <summary>Canva</summary>
+                    <div class="nested-content">
+                        Η απόλυτη φάση. Εκατομμύρια δωρεάν αυτοκόλλητα και γραμματοσειρές για drag and drop.
+                        <br>
+                        <a href="https://www.canva.com/presentations/" target="_blank" class="tool-link">🌐 Άνοιγμα Canva</a>
+                        <a href="https://www.youtube.com/results?search_query=canva+tutorial+greek" target="_blank" class="tool-link yt-link">▶️ Δες Tutorial</a>
+                    </div>
+                </details>
+
+                <details class="nested-details" id="cat-design">
+                    <summary>Pitch</summary>
+                    <div class="nested-content">
+                        Οργανωμένο hub για την παρέα σου. Τέλειο για ultra-premium εμφάνιση.
+                        <br>
+                        <a href="https://pitch.com/" target="_blank" class="tool-link">🌐 Άνοιγμα Pitch</a>
+                    </div>
+                </details>
+            </div>
+        </details>
+
+        <details>
+            <summary>🤖 Τα AI Cheat Codes</summary>
+            <div class="content">
+                <p>Άσε την Τεχνητή Νοημοσύνη να γράψει το προσχέδιο για σένα.</p>
+
+                <details class="nested-details" id="cat-ai">
+                    <summary>Gamma</summary>
+                    <div class="nested-content">
+                        Κυριολεκτικά μαγεία. Γράφεις τι θες και σου φτιάχνει μοντέρνες διαφάνειες.
+                        <br>
+                        <a href="https://gamma.app/" target="_blank" class="tool-link">🌐 Άνοιγμα Gamma</a>
+                        <a href="https://www.youtube.com/results?search_query=gamma+ai+tutorial+greek" target="_blank" class="tool-link yt-link">▶️ Δες Tutorial</a>
+                    </div>
+                </details>
+
+                <details class="nested-details" id="cat-ai">
+                    <summary>Manus AI</summary>
+                    <div class="nested-content">
+                        Κάνει έρευνα για το θέμα σου. Επιπλέον, σου δίνει νέα δωρεάν tokens κάθε μέρα!
+                        <br>
+                        <a href="https://manus.ai/" target="_blank" class="tool-link">🌐 Άνοιγμα Manus AI</a>
+                    </div>
+                </details>
+
+                <details class="nested-details" id="cat-ai">
+                    <summary>QuillBot AI</summary>
+                    <div class="nested-content">
+                        Ρίχνεις τις σημειώσεις σου και σου φτιάχνει το προσχέδιο στο δευτερόλεπτο.
+                        <br>
+                        <a href="https://quillbot.com/" target="_blank" class="tool-link">🌐 Άνοιγμα QuillBot</a>
+                    </div>
+                </details>
+            </div>
+        </details>
+
+        <div class="data-button-container">
+            <a href="https://docs.google.com/spreadsheets/d/1KgvyvTPIZdSGg7JpwOQAWS_oT8QRj3_MJK1pgHL9ODg/edit?usp=sharing" target="_blank" class="data-button">📊 Τα Δεδομένα Σας (Your Data)</a>
+        </div>
+
+        <div class="footer">
+            Δημιουργία: Παναγιώτης Δόμβρος, Εκπαιδευτικός Αγγλικών και Θεατρολόγος, Διευθυντής του 1ου Γυμνασίου Πυλαίας
+        </div>
+    </div>
+</div>
+
+<script>
+    function toggleLanguage() {
+        var englishDiv = document.getElementById("english");
+        var greekDiv = document.getElementById("greek");
+        var toggleBtn = document.getElementById("langToggle");
+
+        if (englishDiv.style.display === "none") {
+            englishDiv.style.display = "block";
+            greekDiv.style.display = "none";
+            toggleBtn.innerHTML = "🇬🇷 Switch to Greek";
+            toggleBtn.style.backgroundColor = "var(--accent-pink)";
+            toggleBtn.style.boxShadow = "0 4px 15px rgba(255, 51, 102, 0.3)";
+        } else {
+            englishDiv.style.display = "none";
+            greekDiv.style.display = "block";
+            toggleBtn.innerHTML = "🇬🇧 Switch to English";
+            toggleBtn.style.backgroundColor = "var(--accent-blue)";
+            toggleBtn.style.boxShadow = "0 4px 15px rgba(0, 194, 255, 0.3)";
+        }
+    }
+</script>
+
+</body>
+</html>
